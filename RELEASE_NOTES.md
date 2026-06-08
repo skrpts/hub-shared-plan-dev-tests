@@ -1,5 +1,8 @@
 # Release Notes
 
+## v1.0.3
+GH#657 Framing B — republish wave. Bundle now ships `dependencies: []` in its signed manifest (injected by `publish-skrpt.mjs` for `--shared` publishes), so the App's dep-referenced install pipeline (post-PR #47) accepts it on standalone update via Hub Update-all. No content changes.
+
 ## v1.0.2
 GH#655 follow-on — republish to populate `nodes[].content` in object_manifest. The /api/shared/<slug>/<v>/metadata endpoint exposes prompt content for the dep-aware engine validator's `prompt.empty_body` check (CLI v0.0.19+). v1.0.1 was pre-content-extension; v1.0.2 publishes via the dual-mode `d1Execute` pipeline so content lands cleanly. No content changes from v1.0.1.
 
