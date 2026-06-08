@@ -3,7 +3,7 @@ id: "78246df2-0a7a-41c4-b571-2edf2944f6f3"
 name: "plan-dev-tests"
 display_name: "Plan Tests"
 description: "Analyses an application and generates a structured test plan with prioritised test cases"
-version: "1.0.1"
+version: "1.0.2"
 engine: ">=0.1.0"
 author:
   name: "skrptiq"
