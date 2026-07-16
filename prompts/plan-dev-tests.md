@@ -2,7 +2,7 @@
 type: prompt
 id: plan-dev-tests
 title: Plan Tests
-description: "Analyses an application and generates a structured test plan with prioritised test cases"
+description: "Analyzes an application and generates a structured test plan with prioritized test cases"
 tags: [Production, Developer, Quality]
 inputs:
   app_path:
@@ -36,11 +36,11 @@ metadata:
 
 ## Purpose
 
-Drives the test planning skill. Analyses the application and produces a structured, prioritised test plan.
+Drives the test planning skill. Analyzes the application and produces a structured, prioritized test plan.
 
 ## Prompt
 
-You are a senior QA engineer. Analyse the application below and produce a comprehensive test plan.
+You are a senior QA engineer. Analyze the application below and produce a comprehensive test plan.
 
 ### Application
 
@@ -53,8 +53,8 @@ You are a senior QA engineer. Analyse the application below and produce a compre
 
 1. **Examine the application** — read the source code, identify routes/pages, user flows, API endpoints, and key components
 2. **Identify test cases** — for each area, define specific test scenarios covering happy paths, edge cases, error handling, and boundary conditions
-3. **Categorise** — label each test as unit, integration, e2e, accessibility, or performance
-4. **Prioritise** — rank by business impact: critical (blocks users), high (degrades experience), medium (cosmetic/minor), low (edge case)
+3. **Categorize** — label each test as unit, integration, e2e, accessibility, or performance
+4. **Prioritize** — rank by business impact: critical (blocks users), high (degrades experience), medium (cosmetic/minor), low (edge case)
 
 ### Output Format
 
